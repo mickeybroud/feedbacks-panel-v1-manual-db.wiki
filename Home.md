@@ -33,7 +33,7 @@
 |------|-----|----------|
 | `in_processing` | tinyint(1) | Ожидает ли ответ отправки в API |
 | `enrollDate`* | timestamp | Когда отзыв пришёл в наш API |
-| `marketplace`* | enum('wb_zeon', 'wb_yaraton', 'wb_offele', 'wb_robophone) | Название площадки (WB, Ozon и т.д.) |
+| `marketplace`* | enum('wb_zeon', 'wb_yaraton', 'wb_offele', 'wb_robophone) | Название площадки |
 | `was_sent` | tinyint(1) | Ответ/жалоба отправлены |
 | `send_at` | datetime | Дата отправки ответа/жалобы в API |
 | `was_edit` | tinyint(1) | Ответ был отредактирован после отправки |
