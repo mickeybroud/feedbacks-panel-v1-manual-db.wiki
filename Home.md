@@ -57,6 +57,7 @@
 | `sent_at` | datetime | Дата отправки в API |
 | `status`* | enum('pending', 'sent', 'not_found_wb') | `pending` (ждёт отправки) / `sent` (отправлено) |
 | `worked_by`* | varchar(255) | Никнейм оператора из `feedbacks.username` |
+| `admin_rating`* | int | Оценка ответа на отзыв от 1 до 10 |
 
 ---
 
@@ -105,6 +106,7 @@
 | `sent_at` | datetime | Дата отправки в API |
 | `status`* | enum('pending', 'sent', 'not_found_wb') | `pending` / `sent` |
 | `worked_by`* | varchar(255) | Никнейм оператора из `feedbacks.username` |
+| `admin_rating`* | int | Оценка ответа на отзыв от 1 до 10 |
 
 ---
 
