@@ -29,8 +29,8 @@ upd 05.12.2025 - добавлены колонки isAbleSupplierFeedbackValuati
 | `brandName`* | varchar(25) | Название бренда |
 | `lastOrderCreatedAt` | datetime | Дата покупки |
 | `subjectName` | varchar(25) | Категория товара (пока не заполняется, можно включить) |
-| `isAbleSupplierFeedbackValuation` | tinyint(1) | Можно ли отправить жалобу на отзыв (так можно определить отклонена ли жалоба) |
-| `supplierFeedbackValuation` | int | Если подавалась жалоба, то здесь указана наша причина жалобы |
+| `isAbleSupplierFeedbackValuation`* | tinyint(1) | Можно ли отправить жалобу на отзыв (так можно определить отклонена ли жалоба) |
+| `supplierFeedbackValuation`* | int | Если подавалась жалоба, то здесь указана наша причина жалобы |
 
 > **Обозначение:** `*` = обязательное поле, всегда приходит и не может быть NULL
 
