@@ -2,6 +2,7 @@
 
 Гайд по таблицам, которые хранят инфу об отзывах и вопросах с маркетплейсов.
 
+
 upd 03.12.2025 - добавлена колонка admin_rating
 
 upd 05.12.2025 - добавлены колонки isAbleSupplierFeedbackValuation, supplierFeedbackValuation
